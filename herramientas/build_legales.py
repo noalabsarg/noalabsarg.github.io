@@ -135,10 +135,10 @@ pagina("terminos", "Términos y condiciones", f'''
 <p>Hacemos sistemas de reservas, pedidos, stock y caja, páginas web y presencia digital para negocios del NOA.</p>
 
 <h2>2. Cómo se contrata</h2>
-<p>La web informa qué hacemos y cuánto cuesta. Cada trabajo se acuerda por escrito antes de empezar (por WhatsApp o por mail alcanza): qué incluye, plazos, precio de instalación y abono mensual. Lo que no figura en esa propuesta aceptada no forma parte del servicio.</p>
+<p>La web informa qué hacemos y cuánto cuesta. Cada trabajo se acuerda por escrito antes de empezar (por WhatsApp o por mail alcanza): qué incluye, plazos, abono mensual y, en el paquete a medida, el precio de instalación. Lo que no figura en esa propuesta aceptada no forma parte del servicio.</p>
 
 <h2>3. Precios y pagos</h2>
-<p>Los precios de la web son finales y en pesos argentinos. La instalación se paga mitad al aceptar la propuesta y mitad al entregar. El abono mensual se paga por mes adelantado y cubre el servidor, la base de datos, las copias de seguridad, el soporte y las mejoras chicas acordadas. Los cambios grandes se cotizan aparte, por escrito, antes de hacerlos. Si cambiamos el precio del abono, te avisamos con al menos 30 días; si no estás de acuerdo, podés dar de baja sin costo.</p>
+<p>Los precios de la web son finales y en pesos argentinos. Hay dos servicios: la plataforma de NOA Labs, con tu link en noalabs.com.ar, que no tiene instalación y cuyo primer mes es sin cargo; y el paquete a medida, cuya instalación se paga mitad al aceptar la propuesta y mitad al entregar. En los dos, el abono mensual se paga por mes adelantado y cubre el servidor, la base de datos, las copias de seguridad, el soporte y las mejoras chicas acordadas. Los cambios grandes se cotizan aparte, por escrito, antes de hacerlos. Si cambiamos el precio del abono, te avisamos con al menos 30 días; si no estás de acuerdo, podés dar de baja sin costo.</p>
 
 <h2>4. Arrepentimiento, reembolsos y baja</h2>
 <p>Tenés 10 días corridos para arrepentirte de la contratación sin dar motivos, con devolución total, desde el <a href="arrepentimiento.html">botón de arrepentimiento</a>. Podés dar de baja el abono cuando quieras desde el <a href="baja.html">botón de baja</a>. <a class="sutil" href="reembolsos.html">Más detalles</a>.</p>
@@ -214,7 +214,7 @@ pagina("reembolsos", "Política de reembolsos", '''
 <h2>Si cancelás después de los 10 días</h2>
 <ul>
 <li><b>Antes de la entrega:</b> te devolvemos el anticipo menos las horas ya trabajadas, que te mostramos detalladas.</li>
-<li><b>Después de la entrega:</b> la instalación no se devuelve, porque el trabajo ya está hecho. Si algo no funciona como se acordó, lo arreglamos sin cargo.</li>
+<li><b>Después de la entrega:</b> la instalación del paquete a medida no se devuelve, porque el trabajo ya está hecho. Si algo no funciona como se acordó, lo arreglamos sin cargo.</li>
 </ul>
 
 <h2>Abono mensual</h2>
